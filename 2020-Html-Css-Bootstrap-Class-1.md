@@ -19,7 +19,6 @@
 * Intro to you and team formation
 
 ### Slack
-* Html and homework
 
 ### New Terms!
 
@@ -34,6 +33,7 @@ You have to be ok with not knowing, looking things up, and asking
 #### Github
 #### Terminal/bash/shell
 #### Text Editor
+#### Reactjs
 #### Localhost
 #### Open Source
 #### Back End
@@ -41,6 +41,7 @@ You have to be ok with not knowing, looking things up, and asking
 #### Boolean
 #### Linux
 #### Bug
+#### MongoDB
 #### Programming Language
 #### Library
 #### Data Type and Data Structure
@@ -60,3 +61,31 @@ You have to be ok with not knowing, looking things up, and asking
     * Displaying the content 
 
 ### Html and Homework
+
+- tags
+- class and id
+- attributes
+- content/children
+- inline vs block
+
+#### thinking like a programmer challenge
+- breaking down a problem into steps
+- taking one step at a time
+- debugging (what information am I being given, and what changed)
+
+broken relative url 
+broken image
+li not inside ul
+non-closed tag
+
+at iteration 15 will there be more $ or more # ?
+# # # $ # # #...
+$ # $ # $ # $...
+# # $ $ # # $...
+
+iteration 3000?
+
+https://medium.com/@AlexDevero/how-to-think-like-a-programmer-tips-for-adopting-problem-solving-mindset-pt-1-479a85fa622a
+https://medium.com/javascript-in-plain-english/how-to-think-like-a-programmer-tips-for-adopting-problem-solving-mindset-pt-2-ee509e31b7e6
+
+making https://en.wikipedia.org/wiki/Dennis_Ritchie 
