@@ -100,6 +100,7 @@ what about iteration 3000?
 
 [reading part 1](https://medium.com/@AlexDevero/how-to-think-like-a-programmer-tips-for-adopting-problem-solving-mindset-pt-1-479a85fa622a) and [part two](https://medium.com/javascript-in-plain-english/how-to-think-like-a-programmer-tips-for-adopting-problem-solving-mindset-pt-2-ee509e31b7e6)
 
+[html overview](https://github.com/okcoders/2020-web-dev/blob/master/01-html-css-bootstrap/01-hello-world/README.md)
 
 Try to replicate as best you can the following page: https://en.wikipedia.org/wiki/Dennis_Ritchie 
 
