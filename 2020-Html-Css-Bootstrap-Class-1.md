@@ -19,6 +19,7 @@
 * Intro to you and team formation
 
 ### Slack
+* we will be using slack as our primary communication tool
 
 ### New Terms!
 
@@ -52,7 +53,7 @@ You have to be ok with not knowing, looking things up, and asking
 #### API
 #### Deployment
 
-### The Full Stack
+### The Full Stack and Modern Web Apps
 
 * The full stack (the modules)
     * Database entry
@@ -60,32 +61,46 @@ You have to be ok with not knowing, looking things up, and asking
     * Pulling the database entry from where it is exposed
     * Displaying the content 
 
-### Html and Homework
+#### thinking like a programmer challenge
+- breaking down a problem into steps
+- taking one step at a time
+- sort a list
+
+### Html
 
 - tags
 - class and id
 - attributes
 - content/children
 - inline vs block
+- chrome dev tools
 
-#### thinking like a programmer challenge
-- breaking down a problem into steps
-- taking one step at a time
-- debugging (what information am I being given, and what changed)
+### Homework!
 
-broken relative url 
-broken image
-li not inside ul
-non-closed tag
+Make sure you have downloaded the this [repo](https://github.com/okcoders/2020-web-dev)
 
-at iteration 15 will there be more $ or more # ?
+There is a file in it [here](https://github.com/okcoders/2020-web-dev/blob/master/01-html-css-bootstrap/01-hello-world/homework.html). Open the file in google chrome.
+
+There are a few problems with the file you need to fix:
+
+- the another page link is not working for some reason
+- the title is not showing up
+- the formatting of the third list item is off
+- bonus, there is another problem with the page, but it is not actually changing the page itself, it is just incorrect html. See if you can spot it
+
+Look at the below sequenece: 
+```
 # # # $ # # #...
 $ # $ # $ # $...
 # # $ $ # # $...
+```
 
-iteration 3000?
+at iteration 15 (column 15) will there be more $ or more #?
+what about iteration 3000?
 
-https://medium.com/@AlexDevero/how-to-think-like-a-programmer-tips-for-adopting-problem-solving-mindset-pt-1-479a85fa622a
-https://medium.com/javascript-in-plain-english/how-to-think-like-a-programmer-tips-for-adopting-problem-solving-mindset-pt-2-ee509e31b7e6
+[reading part 1](https://medium.com/@AlexDevero/how-to-think-like-a-programmer-tips-for-adopting-problem-solving-mindset-pt-1-479a85fa622a) and [part two](https://medium.com/javascript-in-plain-english/how-to-think-like-a-programmer-tips-for-adopting-problem-solving-mindset-pt-2-ee509e31b7e6)
 
-making https://en.wikipedia.org/wiki/Dennis_Ritchie 
+
+Try to replicate as best you can the following page: https://en.wikipedia.org/wiki/Dennis_Ritchie 
+
+Start going through this content: [free code camp](https://www.freecodecamp.org/learn), specifically: [html](https://www.freecodecamp.org/learn/responsive-web-design/basic-html-and-html5/)
